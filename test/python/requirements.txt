@@ -1,8 +1,8 @@
 coloredlogs
 flatbuffers
-numpy<2
+numpy<3
 packaging
-protobuf==5.29.5
+protobuf==5.29.6
 sympy
 pytest
 onnx
